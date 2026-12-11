@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Nguyễn Bảo Tiến Phát</title><desc id="desc">Computer Engineering student at UIT – VNU-HCM. Software, systems, and everything in between.</desc>
+  <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#242d42" stroke-width="1"/></pattern><linearGradient id="fade"><stop stop-color="#b0bfff"/><stop offset="1" stop-color="#7f99c7"/></linearGradient></defs>
+  <rect width="1200" height="360" rx="18" fill="#0b0d11"/>
+  <rect x="760" width="440" height="360" fill="url(#grid)"/>
+  <path d="M64 67h28" stroke="#b0bfff" stroke-width="2"/>
+  <text x="108" y="72" fill="#a2acc0" font-family="monospace" font-size="13" letter-spacing="2">PHATNBT / ENGINEERING</text>
+  <text x="60" y="157" fill="#eeeff4" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="600">Nguyễn Bảo Tiến Phát<tspan fill="#b0bfff">.</tspan></text>
+  <text x="64" y="207" fill="#a2acc0" font-family="Segoe UI,Arial,sans-serif" font-size="21">Software, systems, and everything in between.</text>
+  <text x="64" y="291" fill="#b0bfff" font-family="monospace" font-size="13" letter-spacing="1">COMPUTER ENGINEERING STUDENT · UIT – VNU-HCM</text>
+  <g fill="none" stroke="#6f84b1" stroke-width="1.5"><path d="m845 176 130-76 130 76-130 76z" fill="#1b2336"/><path d="m845 176v29l130 76 130-76v-29M975 252v29"/><path d="m875 153-40-24h-40m155-16V67m80 66 42-24h40m-34 118 44 25h36m-213-26-43 25h-50"/></g>
+  <text x="951" y="192" fill="url(#fade)" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="600">p.</text>
+</svg>
