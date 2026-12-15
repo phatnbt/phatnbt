@@ -1,10 +1,11 @@
 # Nguyễn Bảo Tiến Phát
 
-Computer Engineering student at UIT · VNU-HCM, interested in digital circuits, IC design, embedded robotics and Edge AI.
+Sinh viên Kỹ thuật máy tính tại UIT · ĐHQG TP.HCM, quan tâm đến thiết kế số, robot nhúng và Edge AI.
 
-[Portfolio](https://phatnbt-portfolio.vercel.app/) · [Try the 1-bit full adder](https://phatnbt-portfolio.vercel.app/#logic)
+## Dự án nổi bật
 
-## Projects and research
+- [HEALTHINFO IV](https://phatnbt-portfolio.vercel.app/#research) — Nghiên cứu nhóm về rào cản chi phí trong chăm sóc y tế bằng học máy giải thích được.
+- [C++ Sorting Benchmark](https://github.com/phatnbt/sorting-algorithm-benchmark) — So sánh bốn thuật toán sắp xếp và công bố số liệu đo.
+- [Sơn Tiến Bảo](https://phatnbt-portfolio.vercel.app/#son-tien-bao) — Đóng góp tính năng so sánh sản phẩm và logic phản hồi chatbot.
 
-- **[C++ Sorting Benchmark](https://github.com/phatnbt/sorting-algorithm-benchmark)** — Compared QuickSort, HeapSort, MergeSort and `std::sort` across ten datasets of one million values each. Includes timing data and a report.
-- **[HEALTHINFO IV](https://phatnbt-portfolio.vercel.app/#research)** — Group presentation on survey-aware explainable machine learning for cost-related barriers to medical care. The portfolio includes the presentation certificate.
+[Xem portfolio trên Vercel](https://phatnbt-portfolio.vercel.app/)
