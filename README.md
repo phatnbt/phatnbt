@@ -10,7 +10,7 @@ Mình học Kỹ thuật máy tính tại UIT, ĐHQG TP.HCM. Mình quan tâm đ�
 
 ### [HEALTHINFO IV](https://phatnbt-portfolio.vercel.app/#research)
 
-Nghiên cứu nhóm về rào cản chi phí khi tiếp cận chăm sóc y tế. Mình tham gia kiểm tra độ vững của mô hình và giải thích kết quả bằng SHAP. [Chứng nhận trình bày](https://phatnbt-portfolio.vercel.app/certificates/healthinfo-iv-presentation.pdf)
+Nghiên cứu nhóm về rào cản chi phí khi tiếp cận chăm sóc y tế.  [Chứng nhận trình bày](https://phatnbt-portfolio.vercel.app/certificates/healthinfo-iv-presentation.pdf)
 
 ### [C++ Sorting Benchmark](https://github.com/phatnbt/sorting-algorithm-benchmark)
 
